@@ -2,7 +2,7 @@
   "title": "Вечерний чек-ин. Проверка дневника уже сделана, вот что не х",
   "surface": "telegram",
   "created": "2026-11-28T18:30:38.102Z",
-  "updated": "2026-11-28T18:30:38.102Z",
+  "updated": "2026-11-28T19:26:23.685Z",
   "messages": [
     {
       "role": "user",
@@ -14,6 +14,154 @@
       "text": "Эд, как вечер? Настроение можно цифрой от 1 до 5 или парой слов.\nДутастерид сегодня принял? Все шесть заходов с Конновым в GoodSky отлетал?\nВ почте отметила прочитанными два письма: про списание баллов и вебинар Qwen.",
       "model": "fast",
       "ts": "2026-11-28T18:30:38.102Z"
+    },
+    {
+      "role": "user",
+      "text": "Время Кто летает\n10:00 Серега и Глеб\n10:30 Женя и Эдик\n11:00 Глеб и Серега\n\n12:00 Женя и Глеб\n12:30 Эдик и Аня\n13:00 Серега и Женя\n\n14:00 Глеб и Аня\n14:30 Серега и Эдик\n15:00 Глеб и Аня\n\n17:30 Эдик и Женя\n18:00 глеб и Аня\n18:30 Эдик и Женя\n\n19:30 Серега и Аня\n20:00 Эдик и Женя\n20:30 Серега и Аня\n\nДобавь в поездку и в календарь события",
+      "ts": "2026-11-28T19:26:23.685Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Обновила твои шесть заходов GoodSky на 28 ноября в поездке и календаре: 10:30, 12:30, 14:30, 17:30, 18:30 и 20:00. В описания добавила пары и расписание группы по блокам.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "trip",
+          "input": {
+            "trip": "GoodSky — кемп Коннова (ноябрь)"
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "ht9iorndsm1pjcgv8j7sdr843k"
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "2rbuap6kaudhq2biunl7ab9c1c"
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "s6qb699dvkh454r37g29rbos40",
+            "day": "2026-11-28",
+            "start": "14:30",
+            "minutes": 30
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "pf52pu0c755m29n3i0gru2dg28"
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "ts233lbhp1qsnncot56vv8e7ns"
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "t38upasjmo9bqb996grr2kal48",
+            "day": "2026-11-28",
+            "start": "20:00",
+            "minutes": 30
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-869bbdd0a0b56b60cd5a",
+            "event": "ht9iorndsm1pjcgv8j7sdr843k",
+            "date": "2026-11-28",
+            "time": "10:30",
+            "end_date": "2026-11-28",
+            "end_time": "11:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-cd3cd29d5d633b5f2db9",
+            "event": "2rbuap6kaudhq2biunl7ab9c1c",
+            "date": "2026-11-28",
+            "time": "12:30",
+            "end_date": "2026-11-28",
+            "end_time": "13:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-39035fa8a7e90687591e",
+            "event": "s6qb699dvkh454r37g29rbos40",
+            "date": "2026-11-28",
+            "time": "14:30",
+            "end_date": "2026-11-28",
+            "end_time": "15:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-a26fe976ab48ef54be65",
+            "event": "pf52pu0c755m29n3i0gru2dg28",
+            "date": "2026-11-28",
+            "time": "17:30",
+            "end_date": "2026-11-28",
+            "end_time": "18:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-71c7f56b94f8a196a940",
+            "event": "ts233lbhp1qsnncot56vv8e7ns",
+            "date": "2026-11-28",
+            "time": "18:30",
+            "end_date": "2026-11-28",
+            "end_time": "19:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-53f731d4fc8ce49eb076",
+            "event": "t38upasjmo9bqb996grr2kal48",
+            "date": "2026-11-28",
+            "time": "20:00",
+            "end_date": "2026-11-28",
+            "end_time": "20:30",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow"
+          }
+        }
+      ],
+      "ts": "2026-11-28T19:26:23.685Z"
     }
   ]
 }
