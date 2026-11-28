@@ -2,7 +2,7 @@
   "title": "Вечерний чек-ин. Проверка дневника уже сделана, вот что не х",
   "surface": "telegram",
   "created": "2026-11-28T18:30:38.102Z",
-  "updated": "2026-11-28T19:26:23.685Z",
+  "updated": "2026-11-28T19:50:20.694Z",
   "messages": [
     {
       "role": "user",
@@ -162,6 +162,379 @@
         }
       ],
       "ts": "2026-11-28T19:26:23.685Z"
+    },
+    {
+      "role": "user",
+      "text": "Это было на завтра. Сегодня надо оставить как было",
+      "ts": "2026-11-28T19:50:20.694Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Вернула расписание на 28 ноября в поездке и календаре. На 29 ноября добавила шесть твоих заходов GoodSky: 10:30, 12:30, 14:30, 17:30, 18:30 и 20:00. Пары и расписание группы — в описаниях.",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "trip",
+          "input": {
+            "trip": "GoodSky — кемп Коннова (ноябрь)"
+          }
+        },
+        {
+          "name": "context"
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "ht9iorndsm1pjcgv8j7sdr843k",
+            "day": "2026-11-28",
+            "start": "10:30",
+            "minutes": 30,
+            "description": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию."
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "2rbuap6kaudhq2biunl7ab9c1c",
+            "day": "2026-11-28",
+            "start": "12:30",
+            "minutes": 30,
+            "description": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию."
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "s6qb699dvkh454r37g29rbos40",
+            "day": "2026-11-28",
+            "start": "14:00",
+            "minutes": 30,
+            "description": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию."
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "pf52pu0c755m29n3i0gru2dg28",
+            "day": "2026-11-28",
+            "start": "17:30",
+            "minutes": 30,
+            "description": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию."
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "ts233lbhp1qsnncot56vv8e7ns",
+            "day": "2026-11-28",
+            "start": "18:30",
+            "minutes": 30,
+            "description": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию."
+          }
+        },
+        {
+          "name": "calendar_update",
+          "input": {
+            "id": "t38upasjmo9bqb996grr2kal48",
+            "day": "2026-11-28",
+            "start": "20:30",
+            "minutes": 30,
+            "description": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию."
+          }
+        },
+        {
+          "name": "calendar_add",
+          "input": {
+            "day": "2026-11-29",
+            "start": "10:30",
+            "minutes": 30,
+            "summary": "🌪️ GoodSky - Коннов (1х15)",
+            "location": "GoodSky"
+          }
+        },
+        {
+          "name": "calendar_add",
+          "input": {
+            "day": "2026-11-29",
+            "start": "12:30",
+            "minutes": 30,
+            "summary": "🌪️ GoodSky - Коннов (1х15)",
+            "location": "GoodSky"
+          }
+        },
+        {
+          "name": "calendar_add",
+          "input": {
+            "day": "2026-11-29",
+            "start": "14:30",
+            "minutes": 30,
+            "summary": "🌪️ GoodSky - Коннов (1х15)",
+            "location": "GoodSky"
+          }
+        },
+        {
+          "name": "calendar_add",
+          "input": {
+            "day": "2026-11-29",
+            "start": "17:30",
+            "minutes": 30,
+            "summary": "🌪️ GoodSky - Коннов (1х15)",
+            "location": "GoodSky"
+          }
+        },
+        {
+          "name": "calendar_add",
+          "input": {
+            "day": "2026-11-29",
+            "start": "18:30",
+            "minutes": 30,
+            "summary": "🌪️ GoodSky - Коннов (1х15)",
+            "location": "GoodSky"
+          }
+        },
+        {
+          "name": "calendar_add",
+          "input": {
+            "day": "2026-11-29",
+            "start": "20:00",
+            "minutes": 30,
+            "summary": "🌪️ GoodSky - Коннов (1х15)",
+            "location": "GoodSky"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-869bbdd0a0b56b60cd5a",
+            "event": "ht9iorndsm1pjcgv8j7sdr843k",
+            "details": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию.",
+            "date": "2026-11-28",
+            "time": "10:30",
+            "end_date": "2026-11-28",
+            "end_time": "11:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "event": "eonj3be03ouui6b8ucs0m2itgg",
+            "date": "2026-11-29",
+            "time": "10:30",
+            "end_date": "2026-11-29",
+            "end_time": "11:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-cd3cd29d5d633b5f2db9",
+            "event": "2rbuap6kaudhq2biunl7ab9c1c",
+            "details": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию.",
+            "date": "2026-11-28",
+            "time": "12:30",
+            "end_date": "2026-11-28",
+            "end_time": "13:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "event": "aip08iv6olcprj1ue5i226dv9g",
+            "date": "2026-11-29",
+            "time": "12:30",
+            "end_date": "2026-11-29",
+            "end_time": "13:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-39035fa8a7e90687591e",
+            "event": "s6qb699dvkh454r37g29rbos40",
+            "details": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию.",
+            "date": "2026-11-28",
+            "time": "14:00",
+            "end_date": "2026-11-28",
+            "end_time": "14:30",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "event": "38pe3aq5h8mm8fkngc29hv7nas",
+            "date": "2026-11-29",
+            "time": "14:30",
+            "end_date": "2026-11-29",
+            "end_time": "15:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-a26fe976ab48ef54be65",
+            "event": "pf52pu0c755m29n3i0gru2dg28",
+            "details": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию.",
+            "date": "2026-11-28",
+            "time": "17:30",
+            "end_date": "2026-11-28",
+            "end_time": "18:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "event": "n32mo8au9nurgenv5eghuebe84",
+            "date": "2026-11-29",
+            "time": "17:30",
+            "end_date": "2026-11-29",
+            "end_time": "18:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-71c7f56b94f8a196a940",
+            "event": "ts233lbhp1qsnncot56vv8e7ns",
+            "details": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию.",
+            "date": "2026-11-28",
+            "time": "18:30",
+            "end_date": "2026-11-28",
+            "end_time": "19:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "event": "02t49r0996omispmh5fltmpmd4",
+            "date": "2026-11-29",
+            "time": "18:30",
+            "end_date": "2026-11-29",
+            "end_time": "19:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "id": "goodsky-kemp-konnova-noyabr-2026-11-27-slot-53f731d4fc8ce49eb076",
+            "event": "t38upasjmo9bqb996grr2kal48",
+            "details": "Заход с Конновым. 15 минут налёта, 30 минут по расписанию.",
+            "date": "2026-11-28",
+            "time": "20:30",
+            "end_date": "2026-11-28",
+            "end_time": "21:00",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27",
+            "event": "asglgcejef9r3te19a489mrir0",
+            "date": "2026-11-29",
+            "time": "20:00",
+            "end_date": "2026-11-29",
+            "end_time": "20:30",
+            "time_zone": "Europe/Moscow",
+            "end_time_zone": "Europe/Moscow",
+            "tube_minutes": 15,
+            "kind": "activity",
+            "title": "GoodSky — Коннов (1×15 мин)",
+            "to_place": "GoodSky",
+            "status": "booked"
+          }
+        }
+      ],
+      "ts": "2026-11-28T19:50:20.694Z"
     }
   ]
 }
