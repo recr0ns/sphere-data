@@ -2,7 +2,7 @@
   "title": "Составь утренний бриф на сегодня для Telegram (обычный текст",
   "surface": "telegram",
   "created": "2026-11-29T04:30:52.421Z",
-  "updated": "2026-11-29T04:30:52.421Z",
+  "updated": "2026-11-29T07:19:44.704Z",
   "messages": [
     {
       "role": "user",
@@ -100,6 +100,175 @@
         }
       ],
       "ts": "2026-11-29T04:30:52.421Z"
+    },
+    {
+      "role": "user",
+      "text": "все вчерашние заходы по расписанию надо добавить в цель трубы",
+      "ts": "2026-11-29T07:19:44.704Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Записала все 6 вчерашних заходов с Конновым в GoodSky — по 15 минут каждый, всего 1 ч 30 мин налёта. В цели «Аэротруба» теперь 3 часа за неделю.",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2026-11-28",
+            "days": 1
+          }
+        },
+        {
+          "name": "read_table",
+          "input": {
+            "name": "skydive",
+            "last": 15
+          }
+        },
+        {
+          "name": "read_table",
+          "input": {
+            "name": "training",
+            "last": 15
+          }
+        },
+        {
+          "name": "log_skydive",
+          "input": {
+            "day": "2026-11-28",
+            "time": "10:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "kind": "труба",
+            "place": "GoodSky"
+          }
+        },
+        {
+          "name": "log_training",
+          "input": {
+            "day": "2026-11-28",
+            "time": "10:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "type": "аэротруба"
+          }
+        },
+        {
+          "name": "log_skydive",
+          "input": {
+            "day": "2026-11-28",
+            "time": "12:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "kind": "труба",
+            "place": "GoodSky"
+          }
+        },
+        {
+          "name": "log_training",
+          "input": {
+            "day": "2026-11-28",
+            "time": "12:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "type": "аэротруба"
+          }
+        },
+        {
+          "name": "log_skydive",
+          "input": {
+            "day": "2026-11-28",
+            "time": "14:00",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "kind": "труба",
+            "place": "GoodSky"
+          }
+        },
+        {
+          "name": "log_training",
+          "input": {
+            "day": "2026-11-28",
+            "time": "14:00",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "type": "аэротруба"
+          }
+        },
+        {
+          "name": "log_skydive",
+          "input": {
+            "day": "2026-11-28",
+            "time": "17:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "kind": "труба",
+            "place": "GoodSky"
+          }
+        },
+        {
+          "name": "log_training",
+          "input": {
+            "day": "2026-11-28",
+            "time": "17:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "type": "аэротруба"
+          }
+        },
+        {
+          "name": "log_skydive",
+          "input": {
+            "day": "2026-11-28",
+            "time": "18:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "kind": "труба",
+            "place": "GoodSky"
+          }
+        },
+        {
+          "name": "log_training",
+          "input": {
+            "day": "2026-11-28",
+            "time": "18:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "type": "аэротруба"
+          }
+        },
+        {
+          "name": "log_skydive",
+          "input": {
+            "day": "2026-11-28",
+            "time": "20:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "kind": "труба",
+            "place": "GoodSky"
+          }
+        },
+        {
+          "name": "log_training",
+          "input": {
+            "day": "2026-11-28",
+            "time": "20:30",
+            "details": "Кемп Коннова, GoodSky",
+            "minutes": 15,
+            "type": "аэротруба"
+          }
+        },
+        {
+          "name": "trackers",
+          "input": {
+            "weeks": 4
+          }
+        }
+      ],
+      "ts": "2026-11-29T07:19:44.704Z"
     }
   ]
 }
