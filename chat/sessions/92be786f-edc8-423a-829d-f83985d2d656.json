@@ -2,7 +2,7 @@
   "title": "Составь утренний бриф на сегодня для Telegram (обычный текст",
   "surface": "telegram",
   "created": "2026-12-01T04:30:57.338Z",
-  "updated": "2026-12-01T04:30:57.340Z",
+  "updated": "2026-12-01T09:46:04.014Z",
   "messages": [
     {
       "role": "user",
@@ -92,6 +92,170 @@
         }
       ],
       "ts": "2026-12-01T04:30:57.340Z"
+    },
+    {
+      "role": "user",
+      "text": "Создай новую поездку GoodSky - кемп Денисова в январе с 3 по 8е. гостиница забронирована. Можно по аналогии с прошедшей поездкой. Только сейчас с другим инструктором - Алексеем Денисовым.",
+      "ts": "2026-12-01T09:44:47.079Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Создала поездку [GoodSky — кемп Денисова](/trips/goodsky-kemp-denisova-2027-01-03) в Гудермес на 3–8 января 2027. Инструктор — Алексей Денисов.\n\nЖильё отметила как забронированное. По аналогии с прошлой поездкой указала GoodSky Hotel на пять ночей, с заездом 3 января и выездом 8-го.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "trips",
+          "input": {
+            "status": "all"
+          }
+        },
+        {
+          "name": "trip",
+          "input": {
+            "trip": "goodsky-kemp-konnova-noyabr-2026-11-27"
+          }
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2027-01-03",
+            "days": 6
+          }
+        },
+        {
+          "name": "mail_search",
+          "input": {
+            "inbox": false,
+            "days": 45,
+            "query": "{GoodSky Денисов} ",
+            "max": 12
+          }
+        },
+        {
+          "name": "trip_set",
+          "input": {
+            "title": "GoodSky — кемп Денисова",
+            "destination": "Гудермес, Чечня",
+            "start": "2027-01-03",
+            "end": "2027-01-08",
+            "note": "Кемп в аэротрубе GoodSky (Гудермес, ул. Ростовская 2/2). Инструктор — Алексей Денисов."
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "kind": "activity",
+            "title": "Кемп GoodSky — Алексей Денисов",
+            "date": "2027-01-03",
+            "end_date": "2027-01-08",
+            "time": "",
+            "from_place": "GoodSky, Гудермес, ул. Ростовская 2/2",
+            "status": "planned"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "kind": "lodging",
+            "title": "GoodSky Hotel",
+            "date": "2027-01-03",
+            "end_date": "2027-01-08",
+            "time": "",
+            "status": "booked",
+            "details": "Гостиница забронирована со слов Эда. Название и даты проживания указаны по аналогии с прошлой поездкой."
+          }
+        },
+        {
+          "name": "trip_check",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "item": "Жильё на все ночи",
+            "done": true
+          }
+        },
+        {
+          "name": "trip_check",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "item": "Сим-карта",
+            "remove": true
+          }
+        },
+        {
+          "name": "trip_check",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "item": "Паспорт и виза",
+            "remove": true
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "kind": "activity",
+            "title": "Кемп GoodSky — Алексей Денисов",
+            "date": "2027-01-03",
+            "end_date": "2027-01-08",
+            "from_place": "GoodSky, Гудермес, ул. Ростовская 2/2",
+            "status": "planned"
+          }
+        },
+        {
+          "name": "trip_item",
+          "input": {
+            "trip": "goodsky-kemp-denisova-2027-01-03",
+            "kind": "lodging",
+            "title": "GoodSky Hotel",
+            "date": "2027-01-03",
+            "end_date": "2027-01-08",
+            "status": "booked",
+            "details": "Название гостиницы и даты проживания указаны по аналогии с прошлой поездкой."
+          }
+        }
+      ],
+      "ts": "2026-12-01T09:44:47.080Z"
+    },
+    {
+      "role": "user",
+      "text": "на время кемпа удали зал из календаря",
+      "ts": "2026-12-01T09:46:04.014Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Убрала из календаря зал с Антоном 5 января в 20:00 — единственную тренировку на время кемпа. Следующая по расписанию — 12 января.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2027-01-03",
+            "days": 6
+          }
+        },
+        {
+          "name": "calendar_remove",
+          "input": {
+            "id": "_64rjec1h8gr46ba26grk8b9k8l1j0ba28gqj0b9g6123achl6134agq684_20270105T170000Z"
+          }
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2027-01-03",
+            "days": 10
+          }
+        }
+      ],
+      "ts": "2026-12-01T09:46:04.014Z"
     }
   ]
 }
