@@ -2,7 +2,7 @@
   "title": "Составь утренний бриф на сегодня для Telegram (обычный текст",
   "surface": "telegram",
   "created": "2026-12-01T04:30:57.338Z",
-  "updated": "2026-12-01T10:08:33.155Z",
+  "updated": "2026-12-01T10:31:01.099Z",
   "messages": [
     {
       "role": "user",
@@ -283,6 +283,51 @@
         }
       ],
       "ts": "2026-12-01T10:08:33.155Z"
+    },
+    {
+      "role": "user",
+      "text": "объединить бы эти документы в один",
+      "images": 1,
+      "files": [
+        {
+          "type": "image/jpeg",
+          "size": 2841
+        }
+      ],
+      "ts": "2026-12-01T10:31:01.099Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Перенесла недостающие данные в основную карточку «Загранпаспорт». Оба фото пока в отдельных карточках: сейчас я могу прикрепить к одной карточке только один файл. Если пришлёшь двухстраничный PDF с обоими снимками, прикреплю его к основной карточке.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "list_documents"
+        },
+        {
+          "name": "read_note",
+          "input": {
+            "file": "documents/zagranpasport.md"
+          }
+        },
+        {
+          "name": "read_note",
+          "input": {
+            "file": "documents/zagranpasport-alt.md"
+          }
+        },
+        {
+          "name": "save_document",
+          "input": {
+            "slug": "zagranpasport",
+            "title": "Загранпаспорт"
+          }
+        }
+      ],
+      "ts": "2026-12-01T10:31:01.099Z"
     }
   ]
 }
