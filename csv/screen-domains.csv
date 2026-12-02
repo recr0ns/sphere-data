@@ -888,5 +888,8 @@ date,device,domain,minutes
 2026-12-01,mac,homeassistant.local,3.3
 2026-12-01,mac,docs.google.com,3
 2026-12-01,mac,dribbble.com,1.1
-2026-12-02,mac,youtube.com,105.3
+2026-12-02,mac,youtube.com,119.3
+2026-12-02,mac,docs.google.com,1.5
 2026-12-02,mac,ggsel.net,1.2
+2026-12-02,mac,google.com,0.8
+2026-12-02,mac,telemost.yandex.ru,0.7
