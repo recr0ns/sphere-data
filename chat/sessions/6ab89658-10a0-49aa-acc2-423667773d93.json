@@ -2,7 +2,7 @@
   "title": "Составь утренний бриф на сегодня для Telegram (обычный текст",
   "surface": "telegram",
   "created": "2026-12-04T04:30:59.276Z",
-  "updated": "2026-12-04T13:30:54.555Z",
+  "updated": "2026-12-04T13:33:39.467Z",
   "messages": [
     {
       "role": "user",
@@ -178,6 +178,32 @@
         }
       ],
       "ts": "2026-12-04T13:30:54.555Z"
+    },
+    {
+      "role": "user",
+      "text": "убери из календаря",
+      "ts": "2026-12-04T13:33:39.467Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Убрала вечерний Flow из календаря.",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2026-12-04",
+            "days": 1
+          }
+        },
+        {
+          "name": "calendar_remove",
+          "input": {
+            "id": "6tflco1ffkba3aab7rk4r9el88"
+          }
+        }
+      ],
+      "ts": "2026-12-04T13:33:39.467Z"
     }
   ]
 }
