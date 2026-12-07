@@ -914,8 +914,8 @@ date,device,domain,minutes
 2026-12-06,mac,pikabu.ru,19.3
 2026-12-06,mac,etl.tishkin.space,6.6
 2026-12-06,mac,google.com,0.6
-2026-12-07,mac,youtube.com,243.3
-2026-12-07,mac,twitch.tv,45.9
+2026-12-07,mac,youtube.com,264
+2026-12-07,mac,twitch.tv,51.3
 2026-12-07,mac,chatgpt.com,23.9
 2026-12-07,mac,pikabu.ru,16.6
 2026-12-07,mac,google.com,16.2
@@ -928,6 +928,7 @@ date,device,domain,minutes
 2026-12-07,mac,whatismyipaddress.com,3.4
 2026-12-07,mac,saga.tishkin.space,2.9
 2026-12-07,mac,mail.google.com,2.6
+2026-12-07,mac,disk.yandex.ru,2
 2026-12-07,mac,figma.com,1.7
 2026-12-07,mac,settings,1.6
 2026-12-07,mac,career.t1.ru,1.1
