@@ -2,7 +2,7 @@
   "title": "Составь утренний бриф на сегодня для Telegram (обычный текст",
   "surface": "telegram",
   "created": "2026-12-08T04:30:45.665Z",
-  "updated": "2026-12-08T04:30:45.665Z",
+  "updated": "2026-12-08T10:59:14.689Z",
   "messages": [
     {
       "role": "user",
@@ -100,6 +100,179 @@
         }
       ],
       "ts": "2026-12-08T04:30:45.665Z"
+    },
+    {
+      "role": "user",
+      "text": "Сохрани документ ИИН Казахстана",
+      "images": 1,
+      "files": [
+        {
+          "type": "image/jpeg",
+          "size": 44001
+        }
+      ],
+      "ts": "2026-12-08T10:53:57.145Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Сохранила «ИИН Казахстана» в разделе «Личные». Фото свидетельства прикрепила, данные с него внесла в карточку.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "list_documents"
+        },
+        {
+          "name": "save_document",
+          "input": {
+            "title": "ИИН Казахстана",
+            "slug": "iin-kazakhstana",
+            "category": "личные",
+            "attachments": 1
+          }
+        },
+        {
+          "name": "list_documents"
+        }
+      ],
+      "ts": "2026-12-08T10:53:57.145Z"
+    },
+    {
+      "role": "user",
+      "text": "Объедини 2а документа с моим загран паспортом в один. Сейчас документ может хранить больше одного фото",
+      "ts": "2026-12-08T10:56:30.128Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Объединить карточки пока не удалось. Пришли сюда фото из «Загранпаспорт (доп. фото)» — прикреплю его к основной карточке, проверю, что там оба снимка, и уберу дубликат. Сейчас обе карточки на месте.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "list_documents"
+        },
+        {
+          "name": "read_note",
+          "input": {
+            "file": "documents/zagranpasport.md"
+          }
+        },
+        {
+          "name": "read_note",
+          "input": {
+            "file": "documents/zagranpasport-alt.md"
+          }
+        },
+        {
+          "name": "save_document",
+          "input": {
+            "slug": "zagranpasport",
+            "title": "Загранпаспорт",
+            "existing_only": true,
+            "attachments": 1
+          }
+        }
+      ],
+      "ts": "2026-12-08T10:56:30.128Z"
+    },
+    {
+      "role": "user",
+      "text": "вот доп фото паспорта",
+      "images": 1,
+      "files": [
+        {
+          "type": "image/jpeg",
+          "size": 24408
+        }
+      ],
+      "ts": "2026-12-08T10:57:14.108Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Объединила карточки. В разделе «Личные» теперь один «Загранпаспорт» с двумя фото. Дубликат удалила.",
+      "model": "balanced",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "save_document",
+          "input": {
+            "slug": "zagranpasport",
+            "title": "Загранпаспорт",
+            "existing_only": true,
+            "attachments": 1
+          }
+        },
+        {
+          "name": "remove_document",
+          "input": {
+            "slug": "zagranpasport-alt"
+          }
+        },
+        {
+          "name": "list_documents"
+        }
+      ],
+      "ts": "2026-12-08T10:57:14.108Z"
+    },
+    {
+      "role": "user",
+      "text": "почему фото в таком плохом разрешении прикрепилось?",
+      "ts": "2026-12-08T10:58:33.488Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Дополнительное фото пришло в чат уже в низком разрешении, поэтому мелкий текст на нём размытый. Вероятно, Telegram сжал снимок при отправке как фото. Пришли оригинал через «Файл», и я заменю дополнительный снимок в карточке.",
+      "model": "fast",
+      "ts": "2026-12-08T10:58:33.488Z"
+    },
+    {
+      "role": "user",
+      "text": "прикрепляю",
+      "images": 1,
+      "files": [
+        {
+          "name": "photo_2026-12-08_13-57-41.jpg",
+          "type": "image/jpeg",
+          "size": 95748
+        }
+      ],
+      "ts": "2026-12-08T10:59:14.689Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Заменила размытый снимок на новый, более чёткий. В карточке «Загранпаспорт» теперь два фото: основное и новое дополнительное.",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "save_document",
+          "input": {
+            "slug": "zagranpasport",
+            "title": "Загранпаспорт",
+            "existing_only": true,
+            "attachments": 1
+          }
+        },
+        {
+          "name": "list_documents"
+        },
+        {
+          "name": "remove_document_file",
+          "input": {
+            "slug": "zagranpasport",
+            "file": "zagranpasport--0f371e2ed724b7009d4f5eea15177ec68b951e89.jpg"
+          }
+        }
+      ],
+      "ts": "2026-12-08T10:59:14.689Z"
     }
   ]
 }
