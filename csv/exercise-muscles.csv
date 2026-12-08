@@ -9,8 +9,8 @@ exercise,muscles,alias_of
 задние дельты в тренажёре,"back-deltoids,upper-back,trapezius",
 маятниковый присед,"quadriceps,hamstring,gluteal",
 обратный присед с упором,"quadriceps,gluteal,hamstring,adductor",
-отведение бедра сидя в блочном тренажере,"gluteal,hamstring",
-отведение плеча в блочном тренажёре,"front-deltoids,back-deltoids,trapezius",
+отведение бедра сидя в блочном тренажере,"abductors,gluteal",
+отведение плеча в блочном тренажёре,"front-deltoids,trapezius",
 планка,"abs,obliques",
 планка на локтях вперёд,"abs,obliques",
 подъём штанги на бицепс,"biceps,forearm",
@@ -23,5 +23,6 @@ exercise,muscles,alias_of
 тяга верхнего блока на трицепс,triceps,
 тяга горизонтального блока к животу,"upper-back,biceps,trapezius,back-deltoids",
 тяга к животу на горизонтальном блоке,,тяга горизонтального блока к животу
+тяга на спину,"upper-back,biceps,trapezius,back-deltoids",
 экстензия на наклонной скамье (акцент на ягодицы),"gluteal,hamstring",
 ягодичный мост в рычажном тренажере,"gluteal,hamstring",
