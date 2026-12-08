@@ -1,4 +1,52 @@
 {
   "mood": "playful",
-  "chatModel": "auto"
+  "chatModel": "auto",
+  "startLinks": [
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "url": "https://www.youtube.com/",
+      "color": "bad"
+    },
+    {
+      "id": "gmail",
+      "title": "Gmail",
+      "url": "https://mail.google.com/",
+      "color": "bad"
+    },
+    {
+      "id": "calendar",
+      "title": "Календарь",
+      "url": "https://calendar.google.com/",
+      "color": "blue"
+    },
+    {
+      "id": "twitch",
+      "title": "Twitch",
+      "url": "https://www.twitch.tv/"
+    },
+    {
+      "id": "chatgpt",
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "color": "good"
+    },
+    {
+      "id": "github",
+      "title": "GitHub",
+      "url": "https://github.com/"
+    },
+    {
+      "id": "gosuslugi",
+      "title": "Госуслуги",
+      "url": "https://www.gosuslugi.ru/",
+      "color": "blue"
+    },
+    {
+      "id": "ozon",
+      "title": "Ozon",
+      "url": "https://www.ozon.ru/",
+      "color": "blue"
+    }
+  ]
 }
