@@ -674,7 +674,7 @@ date,device,app,minutes
 2026-12-08,mac,Ghostty,2.4
 2026-12-08,mac,Warp,0.9
 2026-12-09,android,Dreams,638.6
-2026-12-09,mac,Google Chrome,329.3
+2026-12-09,mac,Google Chrome,332.3
 2026-12-09,mac,Telegram,116.5
 2026-12-09,mac,Claude,49.4
 2026-12-09,mac,ChatGPT,18.3
@@ -682,3 +682,7 @@ date,device,app,minutes
 2026-12-09,mac,Steam Helper,1.5
 2026-12-09,mac,Ghostty,1.2
 2026-12-09,mac,Finder,0.6
+2026-12-10,mac,Google Chrome,14.5
+2026-12-10,mac,Claude,3.7
+2026-12-10,mac,Telegram,2.4
+2026-12-10,mac,FigCraft,1.9
