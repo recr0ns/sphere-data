@@ -1004,11 +1004,11 @@ date,device,domain,minutes
 2026-12-10,mac,whatismyipaddress.com,0.6
 2026-12-10,mac,market.yandex.ru,0.5
 2026-12-11,mac,vkvideo.ru,21.1
-2026-12-11,mac,saga.tishkin.space,12.2
+2026-12-11,mac,saga.tishkin.space,13
 2026-12-11,mac,100.92.143.57,11.5
+2026-12-11,mac,twitch.tv,10.2
 2026-12-11,mac,192.168.1.113,10.1
 2026-12-11,mac,timeweb.cloud,8.9
-2026-12-11,mac,twitch.tv,7.3
 2026-12-11,mac,192.168.1.250,6.6
 2026-12-11,mac,google.com,5.5
 2026-12-11,mac,playground.masteringbackend.com,5.2
@@ -1026,6 +1026,7 @@ date,device,domain,minutes
 2026-12-11,mac,192.168.1.85,1.9
 2026-12-11,mac,login.tailscale.com,1.9
 2026-12-11,mac,fornex.com,1.8
+2026-12-11,mac,console.cloud.google.com,1.7
 2026-12-11,mac,github.com,1.7
 2026-12-11,mac,ru.pinterest.com,1.6
 2026-12-11,mac,homeassistant.local,1.4
