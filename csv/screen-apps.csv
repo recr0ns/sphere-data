@@ -693,10 +693,11 @@ date,device,app,minutes
 2026-12-10,mac,Ghostty,1.6
 2026-12-10,mac,Preview,1.1
 2026-12-10,mac,Notes,1
-2026-12-11,mac,Google Chrome,108.7
-2026-12-11,mac,ChatGPT,89
-2026-12-11,mac,Telegram,23.9
+2026-12-11,mac,Google Chrome,121.1
+2026-12-11,mac,ChatGPT,96.9
+2026-12-11,mac,Telegram,24
 2026-12-11,mac,Claude,22.5
+2026-12-11,mac,Code,9.6
 2026-12-11,mac,Tailscale,4.2
 2026-12-11,mac,Notes,4.1
 2026-12-11,mac,Ghostty,3.1
