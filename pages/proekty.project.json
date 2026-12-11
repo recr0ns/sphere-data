@@ -1,0 +1,16 @@
+{
+ "folders": [
+  {
+   "id": "etl",
+   "name": "ETL"
+  },
+  {
+   "id": "postpony",
+   "name": "PostPony"
+  },
+  {
+   "id": "home",
+   "name": "Home"
+  }
+ ]
+}

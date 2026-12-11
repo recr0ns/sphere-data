@@ -5,3 +5,7 @@
 {"id":"202611261429-18v60","at":"2026-11-26 14:29","who":"saga","slug":"test","title":"Test","kind":"project","type":"structure","text":"Удалила проект и 0 док.","added":0,"removed":0,"trash":"202611261429-0d7e48"}
 {"id":"202611270050-6hf0","at":"2026-11-27 00:50","who":"ed","slug":"saga","title":"Сага","kind":"board","type":"structure","text":"Создал доску","added":0,"removed":0}
 {"id":"202611270050-90f1","at":"2026-11-27 00:50","who":"ed","slug":"saga","title":"Сага","kind":"board","type":"board","text":"Изменил доску","added":0,"removed":0}
+{"id":"202612111320-k8b0","at":"2026-12-11 13:20","who":"ed","slug":"proekty","title":"Проекты","kind":"project","type":"structure","text":"Создал проект","added":0,"removed":0}
+{"id":"202612111320-x8c1","at":"2026-12-11 13:20","who":"ed","slug":"proekty","title":"Проекты","kind":"project","type":"structure","text":"Создал папку «ETL»","added":0,"removed":0}
+{"id":"202612111320-17ap2","at":"2026-12-11 13:20","who":"ed","slug":"proekty","title":"Проекты","kind":"project","type":"structure","text":"Создал папку «PostPony»","added":0,"removed":0}
+{"id":"202612111321-1j053","at":"2026-12-11 13:21","who":"ed","slug":"proekty","title":"Проекты","kind":"project","type":"structure","text":"Создал папку «Home»","added":0,"removed":0}
