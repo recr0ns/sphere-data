@@ -2,7 +2,7 @@
   "title": "Составь утренний бриф на сегодня для Telegram (обычный текст",
   "surface": "telegram",
   "created": "2026-12-17T04:30:44.180Z",
-  "updated": "2026-12-17T04:30:44.180Z",
+  "updated": "2026-12-17T08:56:23.741Z",
   "messages": [
     {
       "role": "user",
@@ -84,6 +84,129 @@
         }
       ],
       "ts": "2026-12-17T04:30:44.180Z"
+    },
+    {
+      "role": "user",
+      "text": "посмотри слоты на массаж на сегодня",
+      "ts": "2026-12-17T08:53:35.632Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Сегодня у Саушкина свободных окон нет 😔\n\nЗавтра, 18 декабря, есть 19:00–20:30.\n\n💆🏻‍♂️ Спортивный массаж, 90 минут — 4 300 ₽.\n\nЗаписать на завтра?",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "booking_slots",
+          "input": {
+            "venue": "massage",
+            "days": 1
+          }
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "days": 1
+          }
+        },
+        {
+          "name": "context"
+        }
+      ],
+      "ts": "2026-12-17T08:53:35.632Z"
+    },
+    {
+      "role": "user",
+      "text": "а на пятницу?",
+      "ts": "2026-12-17T08:54:16.589Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Пятница — как раз завтра, 18 декабря 😉\n\nУ Саушкина свободны 14:30, 15:00, 16:00 и 19:00.\n\nПосле работы идеально в 19:00–20:30, календарь свободен.\n\nЗаписываю?",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "booking_slots",
+          "input": {
+            "venue": "massage",
+            "days": 2
+          }
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2026-12-18",
+            "days": 1
+          }
+        }
+      ],
+      "ts": "2026-12-17T08:54:16.589Z"
+    },
+    {
+      "role": "user",
+      "text": "запиши на 19",
+      "ts": "2026-12-17T08:56:23.741Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Эд, дважды попробовала записать, но салон не подтвердил бронь. На пятницу в 19:00 окно ещё свободно.\n\nМожно записаться напрямую — https://n1289201.yclients.com/\n\nВ календарь пока не добавляла.",
+      "model": "fast",
+      "tools": [
+        {
+          "name": "context"
+        },
+        {
+          "name": "booking_book",
+          "input": {
+            "venue": "massage",
+            "day": "2026-12-18",
+            "time": "19:00"
+          }
+        },
+        {
+          "name": "booking_slots",
+          "input": {
+            "venue": "massage",
+            "days": 2
+          }
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2026-12-18",
+            "days": 1
+          }
+        },
+        {
+          "name": "mail_search",
+          "input": {
+            "days": 1,
+            "query": "{Саушкин Yclients}"
+          }
+        },
+        {
+          "name": "booking_book",
+          "input": {
+            "venue": "massage",
+            "day": "2026-12-18",
+            "time": "19:00"
+          }
+        },
+        {
+          "name": "booking_slots",
+          "input": {
+            "venue": "massage",
+            "days": 2
+          }
+        },
+        {
+          "name": "calendar_events",
+          "input": {
+            "from": "2026-12-18",
+            "days": 1
+          }
+        }
+      ],
+      "ts": "2026-12-17T08:56:23.741Z"
     }
   ]
 }
