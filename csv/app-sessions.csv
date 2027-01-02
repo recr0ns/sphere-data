@@ -4659,3 +4659,4 @@ date,device,start,app,package,duration_sec
 2027-01-02,android,16:50:52,Telegram,org.telegram.messenger,10
 2027-01-02,android,16:51:09,Happ,com.happproxy,11
 2027-01-02,android,16:51:23,Gmail,com.google.android.gm,119
+2027-01-02,android,18:43:11,Google Play services,com.google.android.gms,4
