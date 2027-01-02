@@ -4652,3 +4652,10 @@ date,device,start,app,package,duration_sec
 2026-12-08,android,20:37:55,Dreams,com.google.assistant.hubui,3
 2026-12-08,android,20:49:53,Dreams,com.google.assistant.hubui,3
 2026-12-09,android,13:09:36,Dreams,com.google.assistant.hubui,189
+2027-01-02,android,16:50:05,YouTube,com.google.android.youtube,11
+2027-01-02,android,16:50:18,Happ,com.happproxy,7
+2027-01-02,android,16:50:26,YouTube,com.google.android.youtube,5
+2027-01-02,android,16:50:33,Gmail,com.google.android.gm,13
+2027-01-02,android,16:50:52,Telegram,org.telegram.messenger,10
+2027-01-02,android,16:51:09,Happ,com.happproxy,11
+2027-01-02,android,16:51:23,Gmail,com.google.android.gm,119
